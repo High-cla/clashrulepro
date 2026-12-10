@@ -368,7 +368,6 @@ def validate_provider_config(errors: list[str]) -> None:
         "pcdn-domain": ("domain", "mrs"),
         "pcdn-ip": ("ipcidr", "mrs"),
         "pcdn-keyword": ("classical", "text"),
-        "DNS-Domain": ("domain", "mrs"),
         "Fakeip-Domain": ("domain", "mrs"),
         "Fakeip-Keyword": ("classical", "text"),
         "tvbox": ("domain", "mrs"),
@@ -376,7 +375,7 @@ def validate_provider_config(errors: list[str]) -> None:
     }
     optional_generated = {
         "pcdn-domain", "pcdn-ip", "pcdn-keyword",
-        "DNS-Domain", "Fakeip-Domain", "Fakeip-Keyword",
+        "Fakeip-Domain", "Fakeip-Keyword",
     }
     for name, (behavior, file_format) in expected.items():
         provider = providers.get(name)
