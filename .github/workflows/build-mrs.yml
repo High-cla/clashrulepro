@@ -19,6 +19,10 @@ on:
     - cron: "0 7 * * 4" # Every Thursday at 16:00 Asia/Tokyo
   workflow_dispatch:
 
+concurrency:
+  group: build-mrs-${{ github.ref }}
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -61,7 +65,7 @@ jobs:
       - name: Generate rule providers
         run: python scripts/build_mrs.py --mihomo /tmp/mihomo --source-dir .
       - name: Commit generated providers
-        if: github.ref == 'refs/heads/main' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         shell: bash
         run: |
           git config user.name "github-actions[bot]"
