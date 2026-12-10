@@ -16,7 +16,7 @@ on:
       - "requirements-ci.txt"
       - ".github/workflows/build-mrs.yml"
   schedule:
-    - cron: "17 3 * * *"
+    - cron: "0 7 * * 4" # Every Thursday at 16:00 Asia/Tokyo
   workflow_dispatch:
 
 permissions:
