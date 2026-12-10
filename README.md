@@ -45,7 +45,7 @@ python scripts/build_mrs.py --mihomo /path/to/mihomo --source-dir ./rules
 
 ## DNS 防绕过说明
 
-当前配置仍引用 `rule_providers/DNS-Domain.mrs`。原始 `DNS.yaml` 已不在仓库，因此自动扫描不会刷新这份既有 MRS 文件；将兼容的 DNS 规则列表重新放入扫描目录后，脚本会按文件名自动发现并生成对应 provider。DNS 域名规则与 MetaCubeX `category-doh.mrs` 联合使用，可补充常见公共加密 DNS 域名覆盖。
+当前配置使用 MetaCubeX `category-doh.mrs` 提供 DoH 域名分类。仓库已移除 `DNS.yaml` 的旧输入及其历史 `DNS-Domain.mrs` Provider，不再在自动构建或主配置中引用这份已删除的规则文件。
 
 上传的 Mihomo 配置使用两个 DoT 上游：
 - `security.cloudflare-dns.com`：通过代理连接。
