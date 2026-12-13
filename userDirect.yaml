@@ -42,6 +42,7 @@ DOMAIN-SUFFIX,linuxdo.org
 DOMAIN-SUFFIX,playfabapi.com
 DOMAIN-SUFFIX,cm.steampowered.com
 DOMAIN-SUFFIX,steamserver.net
+DOMAIN-SUFFIX,rockstargames.com
 IP-CIDR,43.157.119.41/32,no-resolve
 DST-PORT,853,no-resolve
 DST-PORT,784,no-resolve
