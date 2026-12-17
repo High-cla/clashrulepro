@@ -24,6 +24,7 @@ DOMAIN-SUFFIX,beacon.qq.com
 # HIGH-RISK deny: intentionally block the entire .com.cn suffix because Silver Fox fake-download infrastructure has used .com.cn domains.
 # This is deliberately broad and can block legitimate .com.cn sites as collateral.
 DOMAIN-SUFFIX,com.cn
+DOMAIN-SUFFIX,net.cn
 DOMAIN,oth.str.mdt.qq.com
 DOMAIN-KEYWORD,null
 DOMAIN-KEYWORD,anti
