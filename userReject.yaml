@@ -52,5 +52,5 @@ DOMAIN-REGEX,nintendo-europe\.com
 DOMAIN-REGEX,nintendoswitch\..+
 DOMAIN-REGEX,^t[^.]*\.market\.xiaomi\.com$
 DOMAIN-REGEX,^(diagnosis|api|m\.track)\.ad\.xiaomi\.com$
-DOMAIN-REGEX,.*log.*\.gryphline\.com$
+DOMAIN-REGEX,^(.*[.-])?log([.-].*)?\.gryphline\.com$
 #DOMAIN-SUFFIX,mgr.gameguard.co.kr
