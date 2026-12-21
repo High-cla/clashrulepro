@@ -54,4 +54,5 @@ DOMAIN-REGEX,^t[^.]*\.market\.xiaomi\.com$
 DOMAIN-REGEX,^(diagnosis|api|m\.track)\.ad\.xiaomi\.com$
 DOMAIN-REGEX,^(.*[.-])?(log|sentry|data-p)([.-].*)?\.gryphline\.com$
 DOMAIN-REGEX,^(.*[.-])?(log|sentry)([.-].*)?\.hypergryph\.com$
+DOMAIN-SUFFIX,glcs.listdl.com
 #DOMAIN-SUFFIX,mgr.gameguard.co.kr
